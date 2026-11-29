@@ -82,3 +82,10 @@ Certain values found in [constants.py](./portlandgeneral/constants.py) are copie
 Copyright (C) 2026 Caleb Piekstra. Licensed under the GNU Affero General Public
 License, version 3 only (AGPL-3.0-only); see [LICENSE](LICENSE). Releases up to
 and including v1.2.0 were published under GPL-3.0.
+
+Two parts are not original to this project:
+
+- The Windows event-loop workaround in `portlandgeneral/__init__.py` is taken from a comment on aiohttp's issue 4324 (https://github.com/aio-libs/aiohttp/issues/4324#issuecomment-733884349), by that comment's author. It is credited there, and the AGPL does not claim it.
+- The endpoint URLs and identifiers in `portlandgeneral/constants.py` are Portland General Electric's, as its website uses them.
+
+This project is unofficial and not affiliated with or endorsed by Portland General Electric.
